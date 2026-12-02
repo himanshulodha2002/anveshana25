@@ -1,6 +1,6 @@
 "use client";
 import { CardType } from "@/lib/types";
-import { cn } from "@/lib/utils";
+import { cn, isSafeHttpUrl } from "@/lib/utils";
 import { Globe, Instagram, Linkedin, Mail } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -41,7 +41,7 @@ export const Card = React.memo(
         {card.subtitle}
       </div>
       <div className="flex gap-4 items-center">
-        {card.linkedin && (
+        {isSafeHttpUrl(card.linkedin) && (
           <Link
             href={card.linkedin}
             target="_blank"
@@ -51,7 +51,7 @@ export const Card = React.memo(
             <Linkedin className="w-5 h-5" />
           </Link>
         )}
-        {card.instagram && (
+        {isSafeHttpUrl(card.instagram) && (
           <Link
             href={card.instagram}
             target="_blank"
@@ -69,7 +69,7 @@ export const Card = React.memo(
             <Mail className="w-5 h-5" />
           </Link>
         )}
-        {card.website && (
+        {isSafeHttpUrl(card.website) && (
           <Link
             href={card.website}
             target="_blank"

@@ -28,7 +28,11 @@ export default function Footer() {
                   <a
                     href={link.href}
                     target={link.target}
-                    rel={link.rel}
+                    rel={
+                      link.target === "_blank"
+                        ? link.rel || "noopener noreferrer"
+                        : link.rel || undefined
+                    }
                     className="text-orange-300 hover:text-orange-200 transition-colors flex items-center gap-3 group"
                   >
                     <ExternalLink className="h-5 w-5 group-hover:translate-x-1 transition-transform" />

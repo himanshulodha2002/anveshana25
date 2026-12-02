@@ -240,7 +240,7 @@ export const teamCards = [
     title: "S Meghna",
     subtitle: "President",
     src: president,
-    linkedin: "http://www.linkedin.com/in/s-meghna1603",
+    linkedin: "https://www.linkedin.com/in/s-meghna1603",
     email: "meghnasandi2019@gmail.com",
   },
   {
@@ -269,7 +269,7 @@ export const teamCards = [
     title: "Harshita",
     subtitle: "Design Head",
     src: designteamhead,
-    linkedin: "http://www.linkedin.com/in/harshita-kyadar-9a7177250",
+    linkedin: "https://www.linkedin.com/in/harshita-kyadar-9a7177250",
     email: "kyadarharshita@gmail.com",
   },
   {
