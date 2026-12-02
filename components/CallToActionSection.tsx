@@ -42,7 +42,8 @@ export default function CallToActionSection() {
                   onClick={() =>
                     window.open(
                       "https://unstop.com/p/anveshana-bms-institute-of-technology-and-management-1350340?ref=x70LNhV5",
-                      "_blank"
+                      "_blank",
+                      "noopener,noreferrer"
                     )
                   }
                 >
